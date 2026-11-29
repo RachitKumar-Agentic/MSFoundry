@@ -1,0 +1,12 @@
+[project]
+name = "web-searcher"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "azure-ai-projects==2.2.0",
+    "azure-identity>=1.27.0",
+    "openai==2.9.0",
+    "python-dotenv>=1.2.4",
+]
